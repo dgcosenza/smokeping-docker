@@ -48,9 +48,9 @@ A hardened multi-arch **SmokePing** network latency monitoring and RRD graphing 
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 74.0 MB, arm64: 244.6 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/smokeping@sha256:b89db5d03edadf0961fc50ca605a64d58d86a39a065be18ac1aad6fb8bdd328a` |
-| GHCR mirror | `ghcr.io/dgcosenza/smokeping@sha256:b89db5d03edadf0961fc50ca605a64d58d86a39a065be18ac1aad6fb8bdd328a` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/smokeping@sha256:31ee45d2a68ed70ff662c6bd06b702932f2643960289cec81ad2625a8ba556b2` |
+| GHCR mirror | `ghcr.io/dgcosenza/smokeping@sha256:31ee45d2a68ed70ff662c6bd06b702932f2643960289cec81ad2625a8ba556b2` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (39 upstream-unfixed) |
 <!-- versions:end -->
