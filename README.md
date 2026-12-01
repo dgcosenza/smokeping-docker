@@ -33,7 +33,7 @@ A hardened multi-arch **SmokePing** network latency monitoring and RRD graphing 
 
 - **Docker Hub:** [`dgcosenza/smokeping`](https://hub.docker.com/r/dgcosenza/smokeping)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/smokeping`](https://github.com/dgcosenza/smokeping-docker/pkgs/container/smokeping) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/smokeping`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/smokeping`](https://gitlab.com/dgcosenza/containers/container_registry/13089932) (identical signed digest)
 - **Source Repository:** [`dgcosenza/smokeping-docker`](https://github.com/dgcosenza/smokeping-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened multi-arch **SmokePing** network latency monitoring and RRD graphing 
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/smokeping`), **GHCR** (`ghcr.io/dgcosenza/smokeping`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/smokeping`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -143,6 +145,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/smokeping-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/smokeping:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/smokeping:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/smokeping:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/smokeping:latest --owner dgcosenza
 ```
