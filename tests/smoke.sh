@@ -13,7 +13,7 @@ trap cleanup EXIT
 
 VER="$(docker run --rm "$IMAGE" smokeping --version)"
 echo "SmokePing version: ${VER}"
-printf '%s' "$VER" | grep -qE '^2\.'
+grep -qE '^2\.' <<< "$VER"
 
 docker volume create "$VOL_CFG" >/dev/null
 docker volume create "$VOL_DAT" >/dev/null
@@ -34,7 +34,7 @@ if [ "$(docker inspect -f '{{.State.Health.Status}}' "$CTR")" != "healthy" ]; th
   exit 1
 fi
 
-docker exec "$CTR" curl -fsS http://127.0.0.1:8080/smokeping/smokeping.cgi | grep -q "SmokePing Latency Page"
+docker exec "$CTR" curl -fsS http://127.0.0.1:8080/smokeping/smokeping.cgi | grep "SmokePing Latency Page" >/dev/null
 
 if docker exec -e HC_PORT=59999 "$CTR" /usr/local/bin/smokeping-healthcheck; then
   echo "ERROR: healthcheck passed on closed port!" >&2
