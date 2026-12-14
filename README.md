@@ -49,10 +49,10 @@ A hardened multi-arch **SmokePing** network latency monitoring and RRD graphing 
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 73.4 MB, arm64: 239.7 MB` |
-| Last verified build (UTC) | `2026-12-13` |
-| Published multi-arch digest | `dgcosenza/smokeping@sha256:332b9bbe0b1bf679bf06e9e1e9cc6ebc6fc8b328ab0c4de6be3a1d17a3d89fc4` |
-| GHCR mirror | `ghcr.io/dgcosenza/smokeping@sha256:332b9bbe0b1bf679bf06e9e1e9cc6ebc6fc8b328ab0c4de6be3a1d17a3d89fc4` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/smokeping@sha256:332b9bbe0b1bf679bf06e9e1e9cc6ebc6fc8b328ab0c4de6be3a1d17a3d89fc4` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/smokeping@sha256:52d122ee4e81a7219a8754af6949a72c0cf0da278ff5c11d9a34c5ad20fa2ba0` |
+| GHCR mirror | `ghcr.io/dgcosenza/smokeping@sha256:52d122ee4e81a7219a8754af6949a72c0cf0da278ff5c11d9a34c5ad20fa2ba0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/smokeping@sha256:52d122ee4e81a7219a8754af6949a72c0cf0da278ff5c11d9a34c5ad20fa2ba0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (35 upstream-unfixed) |
 <!-- versions:end -->
