@@ -5,6 +5,18 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [2.8.2] — 2026-12-19
+
+### Automated Daily Build
+- Verified components: SmokePing `2.8.2`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Refreshed debian:trixie-slim base image digest.
+- CVEs resolved since previous scan: `CVE-2026-129891`, `CVE-2026-129892`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/smokeping@sha256:ebc2df05a31bacf465a5ba75ced9398c07c7a1fc86a8b5cc799beaeee8f14fb0` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [2.8.2] — 2026-12-18
 
 ### Automated Daily Build
