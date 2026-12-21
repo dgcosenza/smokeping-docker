@@ -21,12 +21,12 @@
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
-  "base_digest": "sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-20",
-  "built_at_utc": "2026-12-20T10:56:31Z",
-  "image_digest": "dgcosenza/smokeping@sha256:0f702ffefbc8e516518c597e5c1d297d3396b1edcf3f874892db2e5599f221a2",
-  "ghcr_digest": "ghcr.io/dgcosenza/smokeping@sha256:0f702ffefbc8e516518c597e5c1d297d3396b1edcf3f874892db2e5599f221a2",
+  "build_date": "2026-12-21",
+  "built_at_utc": "2026-12-21T13:15:03Z",
+  "image_digest": "dgcosenza/smokeping@sha256:8ebf7e308e61701a78f563536828a0be400af03adb1a7a2b788a7cfcd78894b1",
+  "ghcr_digest": "ghcr.io/dgcosenza/smokeping@sha256:8ebf7e308e61701a78f563536828a0be400af03adb1a7a2b788a7cfcd78894b1",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2019-16224",
