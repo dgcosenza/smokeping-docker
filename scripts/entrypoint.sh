@@ -38,11 +38,10 @@ NG_PID=$!
 cleanup() {
   kill -TERM "$SP_PID" "$NG_PID" 2>/dev/null || true
   wait "$SP_PID" "$NG_PID" 2>/dev/null || true
-  exit 0
 }
-trap cleanup TERM INT
+trap 'cleanup; exit 0' TERM INT
 
-wait -n "$SP_PID" "$NG_PID"
-rc=$?
+rc=0
+wait -n "$SP_PID" "$NG_PID" || rc=$?
 cleanup
 exit "$rc"
